@@ -5,4 +5,4 @@ my first web game
 -css
 -javascript
 
-[🎮 Play Tic-Tac-Toe](https://satitech-admin.github.io/tic-tac-toe/)
+[🎮 Play tic-tac-toe](https://satitech-admin.github.io/tic-tac-toe/)
