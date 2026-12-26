@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+        <title>tic-tac-toe</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body style="background-color: rgb(151, 65, 231);">
+       <h1>TIC-TAC-TOE</h1>
+       <p id="status">Turn: X</p>
+
+       <div id="board">
+        <button class="cell" id="c0" onclick="play(this,0)"></button>
+        <button class="cell" id="c1" onclick="play(this,1)"></button>
+        <button class="cell" id="c2" onclick="play(this,2)"></button>
+        <button class="cell" id="c3" onclick="play(this,3)"></button>
+        <button class="cell" id="c4" onclick="play(this,4)"></button>
+        <button class="cell" id="c5" onclick="play(this,5)"></button>
+        <button class="cell" id="c6" onclick="play(this,6)"></button>
+        <button class="cell" id="c7" onclick="play(this,7)"></button>
+        <button class="cell" id="c8" onclick="play(this,8)"></button>
+       </div> 
+
+       <button id="restart" onclick="restartGame()">Restart Game</button>
+    </body>
+    <script src="script.js"></script>
+</html>
